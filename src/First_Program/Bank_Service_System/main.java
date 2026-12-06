@@ -59,7 +59,7 @@ public class main {
 
             case 2 -> {
             
-                System.out.println("Card Services");
+                System.out.println("Card Service");
                 System.out.println("1. Block Card");
                 System.out.println("2. Change PIN");
                 System.out.println("3. Request New Card");
