@@ -28,7 +28,7 @@ public class main {
 
             case 1 -> {
             
-                System.out.println("Account Services");
+                System.out.println("Account Service");
                 System.out.println("1. Check Balance");
                 System.out.println("2. Update Mobile Number");
                 System.out.println("3. Change Address");
