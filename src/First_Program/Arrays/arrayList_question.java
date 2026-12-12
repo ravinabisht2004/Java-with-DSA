@@ -76,7 +76,7 @@ public class arrayList_question {
             
         };
 
-        System.out.println("Max value : " +max);
+        System.out.println("Max values : " +max);
 
         
 
